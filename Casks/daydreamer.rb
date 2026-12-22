@@ -1,6 +1,6 @@
 cask "daydreamer" do
-  version "2.0.0"
-  sha256 "544e90ea43cf0871ec734f422bff39e7f6a58468220f48bef9ce8ad4be597058"
+  version "2.0.1"
+  sha256 "0091da945728d7bb5507b23f7719107492204781a349c02fd6516a8f0798ef56"
 
   url "https://github.com/lzhgus/daydreamer/releases/download/v#{version}/Daydreamer-#{version}.dmg"
   name "Daydreamer"
