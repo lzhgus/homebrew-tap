@@ -1,6 +1,6 @@
 cask "agent-kanban" do
-  version "0.1.4"
-  sha256 "4d1b57ff40554e8debc53f0f3211a30094a08d73cc5396b6e3d2cfcd32e70296"
+  version "0.1.5"
+  sha256 "b24aec19f11430cc60ea0325a47c9156473221e1442b8770ecc2a10226e0e35e"
 
   url "https://github.com/lzhgus/agent-kanban/releases/download/v#{version}/agent-kanban-#{version}.dmg"
   name "Agent Kanban"
