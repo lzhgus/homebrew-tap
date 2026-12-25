@@ -1,6 +1,6 @@
 cask "agent-kanban" do
-  version "0.1.5"
-  sha256 "b24aec19f11430cc60ea0325a47c9156473221e1442b8770ecc2a10226e0e35e"
+  version "0.1.6"
+  sha256 "e55a3a3fa04a67e805242710ec0f27941d76291e97d15541e1753a2dd25b1bef"
 
   url "https://dl.lzhgus.com/agent-kanban/v#{version}/agent-kanban-#{version}.dmg?src=brew"
   name "Agent Kanban"
