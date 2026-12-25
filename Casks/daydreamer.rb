@@ -2,7 +2,7 @@ cask "daydreamer" do
   version "2.0.1"
   sha256 "0091da945728d7bb5507b23f7719107492204781a349c02fd6516a8f0798ef56"
 
-  url "https://github.com/lzhgus/daydreamer/releases/download/v#{version}/Daydreamer-#{version}.dmg"
+  url "https://dl.lzhgus.com/daydreamer/v#{version}/Daydreamer-#{version}.dmg?src=brew"
   name "Daydreamer"
   desc "Eye-care breaks and focus suite"
   homepage "https://github.com/lzhgus/daydreamer"
